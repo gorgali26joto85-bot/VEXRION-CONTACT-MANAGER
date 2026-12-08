@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/contacts.json
+data/trash.json
+data/settings.json
+backups/*
+!backups/.gitkeep
+contacts_export_*.json
+contacts_export_*.csv
